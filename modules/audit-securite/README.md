@@ -28,7 +28,7 @@ Une mise à jour prend effet au redémarrage de Claude Code.
 Se limite aux lignes modifiées et à ce qu'elles touchent, puis rend `conforme` ou `non conforme` avec le chemin d'exploitation. Le prompt complet : [`agents/audit-securite.md`](agents/audit-securite.md).
 
 ## Limites
-- La lecture seule est imposée par son prompt, pas techniquement : il dispose de Bash.
+- Il dispose de Bash. Sa lecture seule n'est imposée techniquement que si [`orchestre-guard`](../orchestre-guard/README.md) est installé ; sinon elle ne tient qu'à son prompt.
 - Sa description cite `/security-audit`, qui n'est pas dans cette librairie.
 - Tourne sur Opus : plus gourmand en quota que les autres.
 - Ne remplace pas un audit humain ni un scanner.
