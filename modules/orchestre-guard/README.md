@@ -22,7 +22,7 @@ Ne pas le charger en même temps depuis un dossier (`--plugin-dir`, `CLAUDE_CODE
 | Outils ajoutés | `mcp__orchestre-guard__pipeline_graph`, `…_start`, `…_done` |
 | Modèle du worker | sonnet, effort medium |
 | Dépendances | aucune |
-| Claude Code | testé en 2.1.356 |
+| Claude Code | testé en 2.1.339 et 2.1.356, sous Linux |
 | Windows | non testé |
 | OpenCode | non fourni |
 
