@@ -1,6 +1,6 @@
 {
   "name": "orchestre-guard",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Verrou de périmètre, graphe de tâches et agent worker pour l'orchestration.",
   "author": {
     "name": "mushadows"

@@ -1,15 +1,16 @@
 # proteines
 
-Modules IA réutilisables : agents et mods aujourd'hui, skills ensuite. Chaque module s'installe seul et porte sa fiche : rôle, installation, limites, mesures.
+Modules IA réutilisables : skills, agents et mods. Chaque module s'installe seul et porte sa fiche : rôle, installation, limites, mesures.
 
 ## Catalogue
 | Module | Type | Rôle | Outils compatibles |
 |---|---|---|---|
 | [explorer](modules/explorer/README.md) | agent | recherche en lecture seule, peu coûteuse | Claude Code |
 | [auditeur](modules/auditeur/README.md) | agent | audit d'un périmètre de fichiers | Claude Code |
-| [audit-securite](modules/audit-securite/README.md) | agent | audit de sécurité d'un diff | Claude Code |
+| [audit-securite](modules/audit-securite/README.md) | agent + 2 skills | audit de sécurité d'un diff, d'un projet, test d'intrusion sur ses propres services | Claude Code |
 | [verificateur](modules/verificateur/README.md) | agent | contrôle d'un travail contre ses critères | Claude Code |
-| [orchestre-guard](modules/orchestre-guard/README.md) | mod + agent | chaque agent n'écrit que dans ses fichiers | Claude Code |
+| [orchestre-guard](modules/orchestre-guard/README.md) | mod + agent + skill | orchestration multi-agents, chaque agent n'écrit que dans ses fichiers |
+| [audit](modules/audit/README.md) | skill | audit d'une session, d'un projet ou d'un repo de contexte | Claude Code | Claude Code |
 
 ## Utiliser
 ```bash

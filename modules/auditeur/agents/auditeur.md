@@ -1,6 +1,6 @@
 ---
 name: auditeur
-description: Audit en lecture seule d'un périmètre de fichiers selon des axes donnés (cohérence, obsolescence, redondance, portabilité, sécurité…) - constats classés P0/P1/P2 avec fichier:ligne et correction proposée. Ne corrige rien. À utiliser pour les audits multi-axes en parallèle (/context-check, audit d'un repo de contexte ou d'un projet), un auditeur par périmètre disjoint. Pour un diff de code orienté sécurité : audit-securite.
+description: Audit en lecture seule d'un périmètre de fichiers selon des axes donnés (cohérence, obsolescence, redondance, portabilité, sécurité…) - constats classés P0/P1/P2 avec fichier:ligne et correction proposée. Ne corrige rien. À utiliser pour les audits multi-axes en parallèle (skill audit, audit d'un repo de contexte ou d'un projet), un auditeur par périmètre disjoint. Pour un diff de code orienté sécurité : audit-securite.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 effort: medium

@@ -24,6 +24,10 @@
     {
       "name": "orchestre-guard",
       "source": "./modules/orchestre-guard"
+    },
+    {
+      "name": "audit",
+      "source": "./modules/audit"
     }
   ]
 }

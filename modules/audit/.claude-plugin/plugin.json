@@ -1,0 +1,6 @@
+{
+  "name": "audit",
+  "description": "Audit multi-axes d'une session, d'un projet ou d'un repo de contexte, constats prouvés et revérifiés",
+  "version": "1.0.0",
+  "author": { "name": "mushadows" }
+}

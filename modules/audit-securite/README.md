@@ -52,3 +52,11 @@ Non testé :
 
 ## Origine
 Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
+
+## Skills
+| Appel | Rôle |
+|---|---|
+| `/audit-securite:security-audit [projet]` | audit d'un projet entier, code et service déployé |
+| `/audit-securite:pentest-self [service]` | test d'intrusion non destructif sur ses propres services |
+
+`pentest-self` ne sonde rien sans liste de cibles (`~/.config/proteines/pentest-self.md` ou donnée dans la session). Ces garde-fous sont des consignes, pas une protection technique. Skills non mesurés.

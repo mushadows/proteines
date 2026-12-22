@@ -1,0 +1,33 @@
+# audit
+
+Audit d'une session, d'un projet ou d'un repo de contexte. Chaque constat porte sa preuve et les plus graves sont revérifiés avant la synthèse. Lecture seule, sauf demande de correction.
+
+| | |
+|---|---|
+| Type | skill |
+| Appel | `/audit:audit` |
+| Claude Code | testé en 2.1.356, sous Linux |
+| Fonctionne mieux avec | `auditeur`, `audit-securite`, `verificateur` (facultatifs) |
+
+## Usages
+| Argument | Effet |
+|---|---|
+| (vide) | audit de la session en cours |
+| un chemin | audit de ce projet |
+| `rapide` | contrôle du contexte avant une grosse tâche, avec verdict |
+| `contexte [chemin]` | 4 agents en parallèle sur un repo de contexte |
+| `--corrige` | applique les corrections sûres |
+
+## Paramètres locaux
+Facultatifs, dans `~/.config/proteines/audit.md` : chemins, raccourcis de périmètre, dossiers en lecture seule, règles git. Ils priment sur le skill.
+
+## Installer
+```bash
+claude plugin install audit@proteines
+claude plugin update audit@proteines       # mettre à jour
+claude plugin uninstall audit@proteines    # retirer
+```
+
+## Limites
+- La lecture seule tient à la consigne, pas à une protection technique.
+- Mesures : un cas de test écrit (`evals/incoherence-doc`), pas encore lancé.

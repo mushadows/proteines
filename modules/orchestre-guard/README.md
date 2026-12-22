@@ -45,3 +45,6 @@ Il limite aussi le `Bash` de l'agent [`audit-securite`](../audit-securite/README
 
 ## Origine
 Adapté du mod `agents-board` de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
+
+## Skill
+`/orchestre-guard:orchestre <tâche>` : décide s'il faut paralléliser, planifie, attend l'accord, lance les agents avec le verrou, vérifie et synthétise. Paramètres locaux facultatifs : `~/.config/proteines/orchestre.md`. Le skill n'a pas de mesure.
