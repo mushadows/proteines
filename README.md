@@ -22,6 +22,11 @@ claude plugin uninstall explorer@proteines             # retirer un module
 claude plugin marketplace remove proteines             # retirer la librairie et ses modules
 ```
 
+Sur une machine sans clé SSH GitHub (poste de travail, Windows), ajouter la librairie par son adresse HTTPS :
+```bash
+claude plugin marketplace add https://github.com/mushadows/proteines.git
+```
+
 ## Combiner des modules
 Les modules actuels sont indépendants : prends ceux que tu veux. Un module qui dépend d'un autre le déclarera dans sa fiche.
 
