@@ -1,0 +1,8 @@
+{
+  "name": "verificateur",
+  "description": "Vérifie un travail contre ses critères d'acceptation, preuve à l'appui.",
+  "version": "1.0.0",
+  "author": {
+    "name": "mushadows"
+  }
+}

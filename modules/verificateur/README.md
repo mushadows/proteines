@@ -1,0 +1,49 @@
+# verificateur
+
+Contrôle d'un travail contre ses critères. Agent Claude Code, appelé `verificateur:verificateur` une fois installé.
+
+## Quand l'utiliser
+- Oui : vérifier un travail terminé avant de le commiter.
+- Non : pour corriger : il ne corrige rien.
+
+## Installer, mettre à jour, retirer
+```bash
+claude plugin marketplace add mushadows/proteines   # une seule fois
+claude plugin install verificateur@proteines
+claude plugin marketplace update proteines && claude plugin update verificateur@proteines
+claude plugin uninstall verificateur@proteines
+```
+Une mise à jour prend effet au redémarrage de Claude Code.
+
+## Fiche
+| | |
+|---|---|
+| Modèle | sonnet, effort medium |
+| Outils | Read, Grep, Glob, Bash |
+| Dépendances | aucune |
+| Claude Code | testé en 2.1.356 |
+| OpenCode | non fourni |
+
+## Comment il marche
+Lance build et tests, puis juge chaque critère `respecté`, `non respecté` ou `non vérifiable`, avec la preuve. Le prompt complet : [`agents/verificateur.md`](agents/verificateur.md).
+
+## Limites
+- La lecture seule est imposée par son prompt, pas techniquement : il dispose de Bash.
+- Sa description cite `/orchestre`, qui n'est pas dans cette librairie.
+- Exécute les commandes de build et de test du projet : à n'utiliser que sur du code de confiance.
+
+## Tests et mesures
+Cas : [`evals/critere-viole`](evals/critere-viole). Commande : `claude plugin eval modules/verificateur --runs 3 --no-publish`.
+
+Mesuré le 2026-12-22, Claude Code 2.1.356, 3 essais par bras, juge Haiku, modèle de session par défaut.
+
+| | Avec le module | Sans |
+|---|---|---|
+| Réussite | 3/3 | 3/3 |
+| Coût équivalent API par essai | 0.092 $ | 0.113 $ |
+| Durée par essai | 18.0 s | 19.3 s |
+
+**À lire avec prudence :** un seul cas, simple, réussi aussi sans le module. Il prouve que l'agent est lancé et répond juste, **pas** qu'il fait mieux. L'écart de coût et de durée reste indicatif.
+
+## Origine
+Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.

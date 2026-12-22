@@ -1,0 +1,48 @@
+# explorer
+
+Recherche en lecture seule, peu coûteuse. Agent Claude Code, appelé `explorer:explorer` une fois installé.
+
+## Quand l'utiliser
+- Oui : retrouver un fichier, un bout de code ou une décision quand il faut plusieurs recherches.
+- Non : pour un chemin déjà connu.
+
+## Installer, mettre à jour, retirer
+```bash
+claude plugin marketplace add mushadows/proteines   # une seule fois
+claude plugin install explorer@proteines
+claude plugin marketplace update proteines && claude plugin update explorer@proteines
+claude plugin uninstall explorer@proteines
+```
+Une mise à jour prend effet au redémarrage de Claude Code.
+
+## Fiche
+| | |
+|---|---|
+| Modèle | haiku, effort low |
+| Outils | Read, Grep, Glob |
+| Dépendances | aucune |
+| Claude Code | testé en 2.1.356 |
+| OpenCode | non fourni |
+
+## Comment il marche
+Cherche le terme exact, puis élargit une fois. S'il ne trouve rien, il le dit au lieu d'inventer. Rapport de 10 lignes au plus. Le prompt complet : [`agents/explorer.md`](agents/explorer.md).
+
+## Limites
+- Ne lance aucune commande.
+- Rapporte des faits, sans analyse.
+
+## Tests et mesures
+Cas : [`evals/introuvable`](evals/introuvable). Commande : `claude plugin eval modules/explorer --runs 3 --no-publish`.
+
+Mesuré le 2026-12-22, Claude Code 2.1.356, 3 essais par bras, juge Haiku, modèle de session par défaut.
+
+| | Avec le module | Sans |
+|---|---|---|
+| Réussite | 3/3 | 3/3 |
+| Coût équivalent API par essai | 0.070 $ | 0.142 $ |
+| Durée par essai | 14.3 s | 24.0 s |
+
+**À lire avec prudence :** un seul cas, simple, réussi aussi sans le module. Il prouve que l'agent est lancé et répond juste, **pas** qu'il fait mieux. L'écart de coût et de durée reste indicatif.
+
+## Origine
+Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.

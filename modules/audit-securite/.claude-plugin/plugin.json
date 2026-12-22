@@ -1,0 +1,8 @@
+{
+  "name": "audit-securite",
+  "description": "Audit de sécurité d'un diff, en lecture seule.",
+  "version": "1.0.0",
+  "author": {
+    "name": "mushadows"
+  }
+}

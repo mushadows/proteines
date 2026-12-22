@@ -1,0 +1,25 @@
+{
+  "name": "proteines",
+  "description": "Modules IA réutilisables : agents, skills, hooks.",
+  "owner": {
+    "name": "mushadows"
+  },
+  "plugins": [
+    {
+      "name": "explorer",
+      "source": "./modules/explorer"
+    },
+    {
+      "name": "auditeur",
+      "source": "./modules/auditeur"
+    },
+    {
+      "name": "audit-securite",
+      "source": "./modules/audit-securite"
+    },
+    {
+      "name": "verificateur",
+      "source": "./modules/verificateur"
+    }
+  ]
+}
