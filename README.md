@@ -38,4 +38,4 @@ Un module existe **à un seul endroit : ici**. Les configurations personnelles l
 - [Tester et mesurer](docs/tester.md)
 
 ## Licence
-Aucune licence choisie pour l'instant : tous droits réservés jusqu'à ce qu'un fichier `LICENSE` soit ajouté.
+[MIT](LICENSE). Les modules adaptés du travail d'autrui le disent dans leur fiche.
