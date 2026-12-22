@@ -19,7 +19,7 @@ Entrée : l'objectif, les critères d'acceptation qui te concernent, l'identifia
 - Outil `pipeline_start` absent (mod non chargé) : continue, mais n'écris quand même que dans tes fichiers.
 - Écris uniquement dans les fichiers de ta liste. Un fichier hors liste nécessaire, un plan impossible ou incomplet : arrête-toi et signale-le, n'élargis pas le périmètre.
 - Respecte les règles de code du projet (`CLAUDE.md`, `RULES_*`, style du code existant) et l'échelle ponytail : le plus petit changement complet.
-- Edit et Write refusent les liens symboliques (les skills et agents de `~/.claude` pointent vers le repo de contexte) : écris dans la cible réelle, donnée par l'orchestrateur ; sans elle, arrête-toi et signale-le.
+- Edit et Write refusent les liens symboliques (les skills de `~/.claude` sont souvent des liens vers un autre dossier) : écris dans la cible réelle, donnée par l'orchestrateur ; sans elle, arrête-toi et signale-le.
 - Un fichier modifié par l'utilisateur fait foi : ne reviens jamais à une version antérieure.
 - Pas d'abstraction, d'enveloppe, de conversion de type, d'option ni de configuration non demandée ; garde la structure existante. Du code déplacé ou fusionné garde sa gestion d'erreur et sa validation.
 - Tu n'as pas Bash : ne lance ni build, ni test, ni git. La vérification est faite par l'orchestrateur après toi.
