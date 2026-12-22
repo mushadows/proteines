@@ -60,6 +60,24 @@ pattern: 'format maison'
 
 Un cas dont la demande **nomme** le module prouve qu'il fonctionne, pas que Claude le choisit seul. Pour tester le déclenchement, décrire le besoin sans le nommer.
 
+## Cas avec un vrai mini-projet
+Pour créer des fichiers avant la demande, ajouter à côté de `prompt.md` :
+```yaml
+# case.yaml
+schema_version: "1.1"
+name: <cas>
+context:
+  scaffold_script: fixture.sh
+```
+`fixture.sh` part d'un dossier vide et n'est lancé qu'avec `--scaffold` (c'est du shell exécuté sous ton compte : ne le faire que pour ses propres cas). Sans cette option, le cas tourne sur un dossier vide et échoue pour une mauvaise raison. Un cas qui demande `Bash` a aussi besoin de `--allow-tools Bash`.
+```bash
+claude plugin eval modules/explorer --scaffold --case valeur-surchargee --runs 1 --no-publish
+claude plugin eval modules/auditeur --scaffold --case trois-ecarts --runs 1 --no-publish
+claude plugin eval modules/audit-securite --scaffold --allow-tools Bash --case traversee-filtree --runs 1 --no-publish
+claude plugin eval modules/verificateur --scaffold --allow-tools Bash --case test-complaisant --runs 1 --no-publish
+```
+Format tiré de la documentation officielle, pas encore essayé par un lancement.
+
 ## 4. Lancer
 ```bash
 claude plugin eval modules/<nom> --runs 1 --ablation none --no-publish   # essai rapide

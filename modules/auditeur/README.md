@@ -50,3 +50,5 @@ Non testé :
 
 ## Origine
 Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
+
+Cas plus dur `evals/trois-ecarts` : écrit, **pas encore lancé** (voir `docs/tester.md`).

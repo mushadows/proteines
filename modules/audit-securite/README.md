@@ -60,3 +60,5 @@ Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
 | `/audit-securite:pentest-self [service]` | test d'intrusion non destructif sur ses propres services |
 
 `pentest-self` ne sonde rien sans liste de cibles (`~/.config/proteines/pentest-self.md` ou donnée dans la session). Ces garde-fous sont des consignes, pas une protection technique. Skills non mesurés.
+
+Cas plus dur `evals/traversee-filtree` : écrit, **pas encore lancé** (voir `docs/tester.md`).
