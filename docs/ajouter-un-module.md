@@ -1,6 +1,6 @@
 # Créer ou modifier un module
 
-Un module est un plugin Claude Code dans `modules/<nom>/`. Seul le type **agent** a été essayé dans ce dépôt ; les indications sur les skills et les hooks viennent de la [documentation officielle](https://code.claude.com/docs/en/plugins-reference) et restent à vérifier au premier module de ce type.
+Un module est un plugin Claude Code dans `modules/<nom>/`. Les **agents** (dans ce dépôt) et les **skills** (sur un plugin d'essai, 2026-12-23, Claude Code 2.1.356) ont été essayés. Les indications sur les **hooks** viennent de la [documentation officielle](https://code.claude.com/docs/en/plugins-reference) et restent à vérifier.
 
 ## Structure
 ```
@@ -43,7 +43,18 @@ Le prompt : entrée attendue, méthode, règles, format de sortie.
 - Donner le moins d'outils possible. Avec `Bash`, une consigne « lecture seule » n'est pas une protection technique : l'écrire dans les limites.
 
 ## Une skill
-`skills/<skill>/SKILL.md`, appelée `/<plugin>:<skill>`. Frontmatter avec au moins `description`, sur la première ligne du fichier. Garder moins de 500 lignes.
+Une procédure que Claude charge quand la demande correspond à sa description. Fichier `modules/<nom>/skills/<skill>/SKILL.md`, appelée `/<plugin>:<skill>` :
+```markdown
+---
+name: bonjour
+description: Salue une personne au format maison. À utiliser quand on demande de saluer quelqu'un.
+---
+
+Réponds exactement : « Salut <prénom>, format maison. »
+```
+- `---` sur la première ligne du fichier ; la description dit **quand** s'en servir.
+- Garder moins de 500 lignes ; les fichiers annexes (exemples, scripts) vont dans le dossier de la skill.
+- Étapes ensuite identiques : `plugin.json`, fiche, cas de test, catalogue. `claude plugin validate` doit afficher `skills: <plugin>:<skill>`.
 
 ## OpenCode
 Le format d'agent diffère (`mode`, `model: fournisseur/modèle`, `permissions`), et ces plugins ne s'installent pas tels quels. Une version OpenCode vit dans le même module, sous `opencode/`, **seulement si quelqu'un s'en sert**. Aucune n'existe encore.

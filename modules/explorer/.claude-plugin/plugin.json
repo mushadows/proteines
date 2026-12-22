@@ -1,6 +1,8 @@
 {
   "name": "explorer",
   "description": "Agent de recherche en lecture seule, peu coûteux (Haiku).",
-  "version": "1.0.0",
-  "author": { "name": "mushadows" }
+  "version": "1.0.1",
+  "author": {
+    "name": "mushadows"
+  }
 }

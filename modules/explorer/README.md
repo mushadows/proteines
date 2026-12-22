@@ -34,13 +34,16 @@ Cherche le terme exact, puis élargit une fois. S'il ne trouve rien, il le dit a
 ## Tests et mesures
 Cas : [`evals/introuvable`](evals/introuvable). Commande : `claude plugin eval modules/explorer --runs 3 --no-publish`.
 
-Mesuré le 2026-12-22, Claude Code 2.1.356, 3 essais par bras, juge Haiku, modèle de session par défaut.
+Mesuré le 2026-12-22, Claude Code 2.1.356, 3 essais par bras, juge Haiku, modèle de session : celui par défaut, `claude-opus-5-6` (relevé sur un essai du même jour, pas sur ceux-ci).
 
 | | Avec le module | Sans |
 |---|---|---|
 | Réussite | 3/3 | 3/3 |
 | Coût équivalent API par essai | 0.070 $ | 0.142 $ |
 | Durée par essai | 14.3 s | 24.0 s |
+
+Non testé :
+- La demande nommait l'agent : son **déclenchement spontané** d'après sa description n'est pas testé.
 
 **À lire avec prudence :** un seul cas, simple, réussi aussi sans le module. Il prouve que l'agent est lancé et répond juste, **pas** qu'il fait mieux. L'écart de coût et de durée reste indicatif.
 

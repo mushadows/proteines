@@ -34,13 +34,17 @@ Vérifie chaque chemin cité, donne `fichier:ligne` et une correction, classe en
 ## Tests et mesures
 Cas : [`evals/contradiction`](evals/contradiction). Commande : `claude plugin eval modules/auditeur --runs 3 --no-publish`.
 
-Mesuré le 2026-12-22, Claude Code 2.1.356, 3 essais par bras, juge Haiku, modèle de session par défaut.
+Mesuré le 2026-12-22, Claude Code 2.1.356, 3 essais par bras, juge Haiku, modèle de session : celui par défaut, `claude-opus-5-6` (relevé sur un essai du même jour, pas sur ceux-ci).
 
 | | Avec le module | Sans |
 |---|---|---|
 | Réussite | 3/3 | 3/3 |
 | Coût équivalent API par essai | 0.091 $ | 0.126 $ |
 | Durée par essai | 16.7 s | 22.7 s |
+
+Non testé :
+- La demande nommait l'agent : son **déclenchement spontané** d'après sa description n'est pas testé.
+- Les données étaient dans la demande, sans fichier à lire : la lecture d'un vrai projet, `git diff`, le build et les tests n'ont **pas été essayés**.
 
 **À lire avec prudence :** un seul cas, simple, réussi aussi sans le module. Il prouve que l'agent est lancé et répond juste, **pas** qu'il fait mieux. L'écart de coût et de durée reste indicatif.
 

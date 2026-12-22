@@ -42,7 +42,23 @@ arm: with-only
 input_match: '"subagent_type"\s*:\s*"<plugin>:<agent>"'
 ---
 ```
-Pour une skill, la documentation donne `tool: Skill` (non essayé ici).
+Pour une skill, `graders/charge.md` vérifie qu'elle a été chargée (mettre `Skill` dans `allowed_tools`) :
+```markdown
+---
+type: tool_used
+tool: Skill
+input_match: '"skill"\s*:\s*"(?:[\w-]+:)?<skill>"'
+---
+```
+Et un contrôle gratuit sur le texte de la réponse, sans juge :
+```markdown
+---
+type: regex
+pattern: 'format maison'
+---
+```
+
+Un cas dont la demande **nomme** le module prouve qu'il fonctionne, pas que Claude le choisit seul. Pour tester le déclenchement, décrire le besoin sans le nommer.
 
 ## 4. Lancer
 ```bash
