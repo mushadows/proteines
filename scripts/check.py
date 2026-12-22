@@ -21,8 +21,13 @@ for name in sorted(listed.keys() | modules.keys()):
         errors.append(f"{name}: absent du catalogue")
     if not (path / "README.md").is_file():
         errors.append(f"{name}: fiche README.md manquante")
-    if not list(path.glob("evals/*/graders/*.md")):
+    unit = list(path.glob("tests/*.test.ts"))
+    if not unit and not list(path.glob("evals/*/graders/*.md")):
         errors.append(f"{name}: aucun test")
+    if unit and shutil.which("claude"):
+        run = subprocess.run(["claude", "plugin", "test", str(path)], capture_output=True, text=True)
+        if run.returncode:
+            errors.append(f"{name}: claude plugin test échoue")
     manifest = path / ".claude-plugin/plugin.json"
     data = json.loads(manifest.read_text()) if manifest.is_file() else {}
     if data.get("name") != name or not data.get("version"):

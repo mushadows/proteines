@@ -20,6 +20,10 @@
     {
       "name": "verificateur",
       "source": "./modules/verificateur"
+    },
+    {
+      "name": "orchestre-guard",
+      "source": "./modules/orchestre-guard"
     }
   ]
 }

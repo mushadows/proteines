@@ -1,6 +1,6 @@
 # proteines
 
-Modules IA réutilisables : agents aujourd'hui, skills, hooks et plugins ensuite. Chaque module s'installe seul et porte sa fiche : rôle, installation, limites, mesures.
+Modules IA réutilisables : agents et mods aujourd'hui, skills ensuite. Chaque module s'installe seul et porte sa fiche : rôle, installation, limites, mesures.
 
 ## Catalogue
 | Module | Type | Rôle | Outils compatibles |
@@ -9,6 +9,7 @@ Modules IA réutilisables : agents aujourd'hui, skills, hooks et plugins ensuite
 | [auditeur](modules/auditeur/README.md) | agent | audit d'un périmètre de fichiers | Claude Code |
 | [audit-securite](modules/audit-securite/README.md) | agent | audit de sécurité d'un diff | Claude Code |
 | [verificateur](modules/verificateur/README.md) | agent | contrôle d'un travail contre ses critères | Claude Code |
+| [orchestre-guard](modules/orchestre-guard/README.md) | mod + agent | chaque agent n'écrit que dans ses fichiers | Claude Code |
 
 ## Utiliser
 ```bash
@@ -28,7 +29,7 @@ claude plugin marketplace add https://github.com/mushadows/proteines.git
 ```
 
 ## Combiner des modules
-Les modules actuels sont indépendants : prends ceux que tu veux. Un module qui dépend d'un autre le déclarera dans sa fiche.
+Chaque module s'installe seul. Une interaction à connaître : `orchestre-guard` limite aussi le `Bash` d'`audit-securite` à la lecture ; sans lui, cette limite ne tient qu'au prompt de l'agent.
 
 ## Règle de la librairie
 Un module existe **à un seul endroit : ici**. Les configurations personnelles l'installent, elles ne le copient pas. Aucune donnée personnelle ni d'entreprise n'entre dans ce dépôt.

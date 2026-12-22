@@ -1,6 +1,6 @@
 # Créer ou modifier un module
 
-Un module est un plugin Claude Code dans `modules/<nom>/`. Les **agents** (dans ce dépôt) et les **skills** (sur un plugin d'essai, 2026-12-23, Claude Code 2.1.356) ont été essayés. Les indications sur les **hooks** viennent de la [documentation officielle](https://code.claude.com/docs/en/plugins-reference) et restent à vérifier.
+Un module est un plugin Claude Code dans `modules/<nom>/`. Les **agents** (dans ce dépôt) et les **skills** (sur un plugin d'essai, 2026-12-23, Claude Code 2.1.356) ont été essayés. Les **mods** (hooks en modules) ont été essayés avec `orchestre-guard`. Les hooks classiques (commandes shell) viennent de la [documentation officielle](https://code.claude.com/docs/en/plugins-reference) et restent à vérifier.
 
 ## Structure
 ```
@@ -8,7 +8,8 @@ modules/<nom>/
 ├── .claude-plugin/plugin.json   name, description, version, author
 ├── agents/<agent>.md            un agent
 ├── skills/<skill>/SKILL.md      une skill
-├── hooks/hooks.json             des hooks (clé racine "hooks")
+├── hooks/hooks.json             hooks classiques ("hooks") ou mods ("modules")
+├── tests/*.test.ts              tests d'un mod
 ├── evals/<cas>/                 les tests (voir tester.md)
 └── README.md                    la fiche (templates/README-module.md)
 ```
@@ -55,6 +56,14 @@ Réponds exactement : « Salut <prénom>, format maison. »
 - `---` sur la première ligne du fichier ; la description dit **quand** s'en servir.
 - Garder moins de 500 lignes ; les fichiers annexes (exemples, scripts) vont dans le dossier de la skill.
 - Étapes ensuite identiques : `plugin.json`, fiche, cas de test, catalogue. `claude plugin validate` doit afficher `skills: <plugin>:<skill>`.
+
+## Un mod (hooks en modules)
+Du code TypeScript qui réagit aux événements de Claude Code : bloquer un outil, en ajouter un, dessiner un panneau.
+- `hooks/hooks.json` : `{ "modules": ["./register.tsx"] }`
+- `hooks/register.tsx` exporte `register`.
+- `claude plugin validate` liste les événements accrochés ; un hook qui bloque doit avoir un `.catch` qui refuse.
+- Tests : `tests/*.test.ts`, lancés par `claude plugin test modules/<nom>` (gratuit).
+- Un outil ajouté s'appelle `mcp__<plugin>__<outil>`. Un agent du même plugin s'appelle `<plugin>:<agent>` : le code qui reconnaît l'agent par son nom doit accepter ce préfixe.
 
 ## OpenCode
 Le format d'agent diffère (`mode`, `model: fournisseur/modèle`, `permissions`), et ces plugins ne s'installent pas tels quels. Une version OpenCode vit dans le même module, sous `opencode/`, **seulement si quelqu'un s'en sert**. Aucune n'existe encore.
