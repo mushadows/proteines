@@ -1,7 +1,7 @@
 {
   "name": "auditeur",
   "description": "Audit en lecture seule d'un périmètre de fichiers, constats classés P0/P1/P2.",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "author": {
     "name": "mushadows"
   }
