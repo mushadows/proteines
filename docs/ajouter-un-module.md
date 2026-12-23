@@ -66,7 +66,11 @@ Du code TypeScript qui réagit aux événements de Claude Code : bloquer un outi
 - Un outil ajouté s'appelle `mcp__<plugin>__<outil>`. Un agent du même plugin s'appelle `<plugin>:<agent>` : le code qui reconnaît l'agent par son nom doit accepter ce préfixe.
 
 ## OpenCode
-Le format d'agent diffère (`mode`, `model: fournisseur/modèle`, `permissions`), et ces plugins ne s'installent pas tels quels. Une version OpenCode vit dans le même module, sous `opencode/`, **seulement si quelqu'un s'en sert**. Aucune n'existe encore.
+- **Skills :** les `SKILL.md` se chargent tels quels (essayé avec OpenCode 2.6.7). Copier le dossier de la skill dans `.opencode/skills/` ; ne rien dupliquer dans le module. Les agents y portent leur nom court (`auditeur`, pas `auditeur:auditeur`).
+- **Agents :** le format diffère (`mode`, `permissions`), la version vit dans le même module, sous `opencode/<agent>.md`, sans ligne `model:` pour rester indépendante du fournisseur. La copier dans `.opencode/agents/`.
+- **Mods :** un mod Claude Code n'a pas de version OpenCode.
+
+Quand un agent change, changer les deux versions.
 
 ## Modifier un module
 On le modifie **ici**, jamais dans une copie installée.

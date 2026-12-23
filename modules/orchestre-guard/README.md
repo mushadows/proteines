@@ -48,3 +48,6 @@ Adapté du mod `agents-board` de `conspicio-ok/claude-dotfiles`, avec l'accord d
 
 ## Skill
 `/orchestre-guard:orchestre <tâche>` : décide s'il faut paralléliser, planifie, attend l'accord, lance les agents avec le verrou, vérifie et synthétise. Paramètres locaux facultatifs : `~/.config/proteines/orchestre.md`. Le skill n'a pas de mesure.
+
+## OpenCode
+Pas de version : le verrou est un mod Claude Code, et le skill `orchestre` s'appuie sur ses outils.

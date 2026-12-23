@@ -5,12 +5,12 @@ Modules IA réutilisables : skills, agents et mods. Chaque module s'installe seu
 ## Catalogue
 | Module | Type | Rôle | Outils compatibles |
 |---|---|---|---|
-| [explorer](modules/explorer/README.md) | agent | recherche en lecture seule, peu coûteuse | Claude Code |
-| [auditeur](modules/auditeur/README.md) | agent | audit d'un périmètre de fichiers | Claude Code |
-| [audit-securite](modules/audit-securite/README.md) | agent + 2 skills | audit de sécurité d'un diff, d'un projet, test d'intrusion sur ses propres services | Claude Code |
-| [verificateur](modules/verificateur/README.md) | agent | contrôle d'un travail contre ses critères | Claude Code |
+| [explorer](modules/explorer/README.md) | agent | recherche en lecture seule, peu coûteuse | Claude Code, OpenCode |
+| [auditeur](modules/auditeur/README.md) | agent | audit d'un périmètre de fichiers | Claude Code, OpenCode |
+| [audit-securite](modules/audit-securite/README.md) | agent + 2 skills | audit de sécurité d'un diff, d'un projet, test d'intrusion sur ses propres services | Claude Code, OpenCode |
+| [verificateur](modules/verificateur/README.md) | agent | contrôle d'un travail contre ses critères | Claude Code, OpenCode |
 | [orchestre-guard](modules/orchestre-guard/README.md) | mod + agent + skill | orchestration multi-agents, chaque agent n'écrit que dans ses fichiers |
-| [audit](modules/audit/README.md) | skill | audit d'une session, d'un projet ou d'un repo de contexte | Claude Code | Claude Code |
+| [audit](modules/audit/README.md) | skill | audit d'une session, d'un projet ou d'un repo de contexte | Claude Code | Claude Code, OpenCode |
 
 ## Utiliser
 ```bash

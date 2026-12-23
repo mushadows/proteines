@@ -53,3 +53,7 @@ Non testé :
 Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
 
 Cas plus dur `evals/test-complaisant`. Mesuré le 2026-12-23 (Claude Code 2.1.356, modèle par défaut non noté au rapport, 1 essai par bras) : réussi avec et sans le module (aucun écart) ; l'agent n'a **pas** été appelé. Le cas reste trop facile pour mesurer un gain.
+
+## Version OpenCode
+`opencode/verificateur.md` : le copier dans `.opencode/agents/` d'un projet ou dans le dossier `agents/` de la configuration OpenCode. Retirer : supprimer le fichier. Mettre à jour : recopier.
+Aucun modèle n'est imposé ; conseillé : sonnet, en ajoutant `model: <fournisseur>/<modèle>` à l'en-tête. Les droits sont appliqués par OpenCode ; le shell reste ouvert, sa limite à la lecture ne tient qu'à la consigne.

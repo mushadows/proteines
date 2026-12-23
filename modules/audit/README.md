@@ -31,3 +31,6 @@ claude plugin uninstall audit@proteines    # retirer
 ## Limites
 - La lecture seule tient à la consigne, pas à une protection technique.
 - Cas `evals/incoherence-doc`. Mesuré le 2026-12-23 (Claude Code 2.1.356, modèle par défaut non noté au rapport, 1 essai par bras) : réussi avec et sans le module (aucun écart) ; le skill a été chargé sans être nommé. Le cas est trop facile pour mesurer un gain.
+
+## OpenCode
+Copier `skills/audit/` dans `.opencode/skills/` (chargement essayé avec OpenCode 2.6.7, audit complet non essayé).

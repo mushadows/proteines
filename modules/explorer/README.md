@@ -51,3 +51,7 @@ Non testé :
 Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
 
 Cas plus dur `evals/valeur-surchargee`. Mesuré le 2026-12-23 (Claude Code 2.1.356, modèle par défaut non noté au rapport, 1 essai par bras) : réussi avec et sans le module (aucun écart) ; l'agent n'a **pas** été appelé. Le cas reste trop facile pour mesurer un gain.
+
+## Version OpenCode
+`opencode/explorer.md` : le copier dans `.opencode/agents/` d'un projet ou dans le dossier `agents/` de la configuration OpenCode. Retirer : supprimer le fichier. Mettre à jour : recopier.
+Aucun modèle n'est imposé ; conseillé : haiku, en ajoutant `model: <fournisseur>/<modèle>` à l'en-tête. Les droits sont appliqués par OpenCode (lecture et recherche seulement).
