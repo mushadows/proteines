@@ -61,4 +61,4 @@ Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
 
 `pentest-self` ne sonde rien sans liste de cibles (`~/.config/proteines/pentest-self.md` ou donnée dans la session). Ces garde-fous sont des consignes, pas une protection technique. Skills non mesurés.
 
-Cas plus dur `evals/traversee-filtree` : écrit, **pas encore lancé** (voir `docs/tester.md`).
+Cas plus dur `evals/traversee-filtree`. Mesuré le 2026-12-23 (Claude Code 2.1.356, modèle par défaut non noté au rapport, 1 essai par bras) : réussi avec et sans le module (aucun écart) ; l'agent n'a **pas** été appelé. Le cas reste trop facile pour mesurer un gain.

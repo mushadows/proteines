@@ -76,7 +76,7 @@ claude plugin eval modules/auditeur --scaffold --case trois-ecarts --runs 1 --no
 claude plugin eval modules/audit-securite --scaffold --allow-tools Bash --case traversee-filtree --runs 1 --no-publish
 claude plugin eval modules/verificateur --scaffold --allow-tools Bash --case test-complaisant --runs 1 --no-publish
 ```
-Format tiré de la documentation officielle : les fichiers se chargent (vérifié avec `--max-cost-usd 0`, 2.1.356), aucun cas n'a encore été lancé.
+Format tiré de la documentation officielle : les quatre cas ont été lancés le 2026-12-23 (2.1.356).
 
 ## 4. Lancer
 ```bash

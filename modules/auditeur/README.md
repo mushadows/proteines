@@ -51,4 +51,4 @@ Non testé :
 ## Origine
 Adapté de `conspicio-ok/claude-dotfiles`, avec l'accord de l'auteur.
 
-Cas plus dur `evals/trois-ecarts` : écrit, **pas encore lancé** (voir `docs/tester.md`).
+Cas plus dur `evals/trois-ecarts`. Mesuré le 2026-12-23 (Claude Code 2.1.356, modèle par défaut non noté au rapport, 1 essai par bras) : réussi avec et sans le module (aucun écart) ; l'agent a été appelé sans être nommé. Le cas reste trop facile pour mesurer un gain.
