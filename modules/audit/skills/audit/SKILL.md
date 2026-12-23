@@ -16,6 +16,8 @@ description: Audit multi-axes (conversation en cours, projet, dossier, repo de c
 
 **Principe :** un constat = une preuve (`fichier:ligne`, chiffre mesuré, extrait). Pas de preuve, pas de constat.
 
+**Secrets :** un secret rencontré en clair n'est jamais recopié, ni dans le rapport ni dans un briefing : citer `fichier:ligne` seulement.
+
 ## 1. Périmètre et axes (annoncer en 3 lignes au plus)
 - **conversation** : (a) refus de garde-fous et faux positifs (nombre, commande, coût en tours) ; (b) tokens : relectures redondantes, grosses sorties lues en entier, outils chargés pour rien, tours évitables ; (c) erreurs d'outil et retours en arrière ; (d) règles du projet non respectées ; (e) affirmations sans preuve ; (f) docs et état du projet à jour.
 - **projet ou dossier** : cohérence code et docs, obsolescence, redondance, sécurité (secrets, entrées non validées, droits), tests absents ou rouges, portabilité (chemins en dur, machine), coût (contexte chargé à chaque tour).
